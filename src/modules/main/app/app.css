@@ -1,0 +1,10 @@
+.utility-full-height {
+    /* Fill up viewport but compensate for utility bar */
+    height: calc(100vh - 40px);
+    max-height: 100%;
+}
+
+.utility-max-height {
+    /* Limit things like the utility panel */
+    max-height: 50vh;
+}
